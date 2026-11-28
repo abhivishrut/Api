@@ -1,0 +1,632 @@
+{
+  "1": {
+    "name_hi": "हनुमान चालीसा",
+    "god_hi": "हनुमान जी",
+    "desc_en": "Composed by the revered saint Tulsidas, this beloved devotional hymn praises Lord Hanuman's boundless strength, wisdom, and unwavering devotion to Lord Rama. Reciting it bestows courage, removes obstacles, and fills the devotee's heart with divine protection.",
+    "desc_hi": "संत तुलसीदास द्वारा रचित यह लोकप्रिय devotional hymn भगवान हनुमान के असीम बल, ज्ञान और श्री राम के प्रति उनकी अटूट भक्ति का गुणगान करता है। इसका पाठ करने से साहस मिलता है, बाधाएँ दूर होती हैं और भक्त का हृदय divine protection से भर जाता है।"
+  },
+  "2": {
+    "name_hi": "ॐ जय जगदीश हरे",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "This sacred aarti dedicated to Lord Vishnu praises the sustainer of the universe as the ultimate reliever of all devotee sorrows. Chanting this melodious prayer invites peace, prosperity, and divine grace into the household.",
+    "desc_hi": "भगवान विष्णु को समर्पित यह पवित्र आरती ब्रह्मांड के पालनहार की स्तुति करती है जो सभी भक्तों के संकटों को दूर करते हैं। इस मधुर प्रार्थना का गान करने से घर में शांति, समृद्धि और divine grace का आगमन होता है।"
+  },
+  "7": {
+    "name_hi": "गायत्री मन्त्र",
+    "god_hi": "गायत्री माता",
+    "desc_en": "Originating from the Rigveda, this supreme Vedic mantra invokes the divine life-giver to illuminate our intellect and guide us towards righteousness. Regular chanting purifies the mind, enhances spiritual wisdom, and awakens inner brilliance.",
+    "desc_hi": "ऋग्वेद से लिया गया यह सर्वोच्च वैदिक मंत्र divine life-giver का आह्वान करता है ताकि हमारी बुद्धि को प्रकाश मिले और हम सदाचार की ओर अग्रसर हों। नियमित जाप से मन की शुद्धि होती है, spiritual wisdom बढ़ती है और आंतरिक तेज जागृत होता है।"
+  },
+  "8": {
+    "name_hi": "महामृत्युञ्जय मन्त्र",
+    "god_hi": "भगवान शिव",
+    "desc_en": "Also known as the Tryambakam Mantra, this powerful Rigvedic prayer invokes Lord Shiva for healing, rejuvenation, and ultimate liberation from the cycle of death. Chanting it bestows profound physical, mental, and spiritual well-being.",
+    "desc_hi": "त्रयम्बकम मंत्र के रूप में विख्यात यह शक्तिशाली ऋग्वेदिक प्रार्थना स्वास्थ्य लाभ, कायाकल्प और मृत्यु के चक्र से मुक्ति के लिए भगवान शिव का आह्वान करती है। इसके जाप से अगाध शारीरिक, मानसिक और spiritual well-being की प्राप्ति होती है।"
+  },
+  "97": {
+    "name_hi": "ॐ नमः शिवाय",
+    "god_hi": "भगवान शिव",
+    "desc_en": "This foundational Panchakshara mantra from the Yajurveda is a profound salutation to Lord Shiva, representing the supreme reality within oneself. Chanting it calms the restless mind, purifies karma, and leads the seeker toward ultimate liberation.",
+    "desc_hi": "यजुर्वेद का यह मूल पंचाक्षर मंत्र भगवान शिव को एक अगाध नमन है, जो स्वयं के भीतर की परम वास्तविकता का प्रतीक है। इसका निरंतर जाप चंचल मन को शांत करता है, कर्मों को शुद्ध करता है और साधक को परम मुक्ति की ओर ले जाता है।"
+  },
+  "24": {
+    "name_hi": "गणेश आरती",
+    "god_hi": "गणेश जी",
+    "desc_en": "This traditional aarti invokes Lord Ganesha, the remover of obstacles and bestower of wisdom, before the commencement of any worship or endeavor. Singing his praise ensures success, intellect, and auspicious beginnings in all walks of life.",
+    "desc_hi": "किसी भी पूजा या कार्य के आरंभ से पहले विघ्नहर्ता और बुद्धि के दाता भगवान गणेश का आह्वान करने के लिए यह पारंपरिक आरती गाई जाती है। उनकी स्तुति करने से जीवन के सभी क्षेत्रों में सफलता, बुद्धि और शुभता की प्राप्ति होती है।"
+  },
+  "4": {
+    "name_hi": "जय अम्बे गौरी",
+    "god_hi": "दुर्गा माँ",
+    "desc_en": "This revered aarti dedicated to Goddess Amba praises the divine feminine energy that sustains the universe and vanquishes darkness. Devotionally singing her praise invokes her protective motherly grace and spiritual strength.",
+    "desc_hi": "देवी अम्बा को समर्पित यह पूजनीय आरती उस divine feminine energy का गुणगान करती है जो ब्रह्मांड का पोषण करती है और अंधकार का नाश करती है। उनकी भक्तिपूर्वक स्तुति करने से उनकी संरक्षिका मातृकृपा और आध्यात्मिक शक्ति प्राप्त होती है।"
+  },
+  "12": {
+    "name_hi": "शिव आरती",
+    "god_hi": "भगवान शिव",
+    "desc_en": "This majestic aarti honors Lord Shiva, the embodiment of cosmic consciousness and the destroyer of illusion, revered by the holy trinity. Chanting this hymn cleanses the soul of impurities and awakens deep devotion and inner peace.",
+    "desc_hi": "त्रिदेवाें द्वारा पूजित, ब्रह्मांडीय चेतना के प्रतीक और मोह के संहारक भगवान शिव को समर्पित यह भव्य आरती है। इस स्तोत्र का गान करने से आत्मा की शुद्धि होती है और गहरी भक्ति तथा आंतरिक शांति जागृत होती है।"
+  },
+  "16": {
+    "name_hi": "लक्ष्मी आरती",
+    "god_hi": "लक्ष्मी माँ",
+    "desc_en": "This auspicious aarti honors Goddess Lakshmi, the divine provider of wealth, abundance, and spiritual prosperity. Reciting her aarti with a pure heart invites her grace to bless the home with peace, harmony, and lasting fulfillment.",
+    "desc_hi": "धन, ऐश्वर्य और आध्यात्मिक समृद्धि की देवी माँ लक्ष्मी को समर्पित यह पावन आरती है। पवित्र हृदय से उनकी आरती करने से उनके आशीर्वाद से घर में शांति, सद्भाव और स्थायी संपन्नता का वास होता है।"
+  },
+  "39": {
+    "name_hi": "हरे कृष्ण महामन्त्र",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "Comprising the holy names of Krishna and Rama, this sublime 16-word Mahamantra from the Kali-Santarana Upanishad is the essence of Bhakti yoga. Chanting it cleanses the mirror of the heart, awakens dormant love for God, and bestows supreme spiritual bliss.",
+    "desc_hi": "कृष्ण और राम के पवित्र नामों से युक्त कलिसंतरण उपनिषद का यह दिव्य १६-शब्दों का महामंत्र भक्ति योग का सार है। इसका जाप करने से हृदय का दर्पण साफ होता है, ईश्वर के प्रति सुप्त प्रेम जागृत होता है और परम spiritual bliss की प्राप्ति होती है।"
+  },
+  "10": {
+    "name_hi": "श्री राम जय राम जय जय राम",
+    "god_hi": "श्री राम",
+    "desc_en": "This simple yet powerful Rama mantra from Sanatana tradition invokes the supreme name of Lord Rama. Chanting it brings deep peace of mind, purifies the heart, and fosters unwavering devotion to the Lord.",
+    "desc_hi": "सनातन परंपरा का यह सरल किंतु शक्तिशाली राम मंत्र भगवान राम के दिव्य नाम का आह्वान करता है। इसके जाप से मन को गहरी शांति मिलती है, हृदय शुद्ध होता है और भगवान के प्रति अटूट भक्ति बढ़ती है।"
+  },
+  "5": {
+    "name_hi": "वक्रतुण्ड महाकाय",
+    "god_hi": "गणेश जी",
+    "desc_en": "A powerful Sanskrit mantra dedicated to Lord Ganesha, chanted to remove obstacles and seek blessings for success in all endeavours.",
+    "desc_hi": "भगवान गणेश को समर्पित एक शक्तिशाली संस्कृत मंत्र, जिसे सभी कार्यों में सफलता पाने और बाधाओं को दूर करने के लिए जपा जाता है।"
+  },
+  "13": {
+    "name_hi": "कृष्ण आरती",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A devotional Hindi aarti praising Lord Krishna, glorifying his divine beauty, pastimes, and attire.",
+    "desc_hi": "भगवान कृष्ण की स्तुति में गाई जाने वाली एक भक्तिमय हिंदी आरती, जिसमें उनकी दिव्य सुंदरता, लीलाओं और श्रृंगार का वर्णन है।"
+  },
+  "3": {
+    "name_hi": "शिव ताण्डव स्तोत्रम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "A majestic Sanskrit hymn composed by Ravana, praising the fierce and blissful Tandava dance and cosmic power of Lord Shiva.",
+    "desc_hi": "रावण द्वारा रचित एक अत्यंत ओजस्वी संस्कृत स्तोत्र, जो भगवान शिव के तांडव नृत्य और उनकी ब्रह्मांडीय शक्ति का गुणगान करता है।"
+  },
+  "6": {
+    "name_hi": "अच्युताष्टकम्",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A melodious Sanskrit stotram composed by Adi Shankaracharya, chanting the various sacred names and attributes of Lord Krishna.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित एक मधुर संस्कृत स्तोत्र, जिसमें भगवान कृष्ण के विभिन्न पवित्र नामों और गुणों का स्मरण किया गया है।"
+  },
+  "100": {
+    "name_hi": "सुखकर्ता दुःखहर्ता",
+    "god_hi": "गणेश जी",
+    "desc_en": "The most famous Marathi aarti dedicated to Lord Ganesha, composed by Samarth Ramdas Swami, invoking him as the remover of sorrow and giver of happiness.",
+    "desc_hi": "समर्थ रामदास स्वामी द्वारा रचित भगवान गणेश की अत्यंत प्रसिद्ध मराठी आरती, जो उन्हें दुःखहर्ता और सुखकर्ता के रूप में पूजती है।"
+  },
+  "52": {
+    "name_hi": "हनुमान आरती",
+    "god_hi": "हनुमान जी",
+    "desc_en": "A traditional Hindi aarti praising Lord Hanuman's immense strength, devotion to Lord Rama, and his protection of devotees.",
+    "desc_hi": "हनुमान जी की महिमा, उनके बल, भगवान राम के प्रति उनकी भक्ति और भक्तों की रक्षा करने के भाव को दर्शाती पारंपरिक हिंदी आरती।"
+  },
+  "102": {
+    "name_hi": "बजरंग बाण",
+    "god_hi": "हनुमान जी",
+    "desc_en": "A powerful Awadhi devotional hymn dedicated to Lord Hanuman, recited to invoke his fierce intervention and protection against enemies and evil forces.",
+    "desc_hi": "संकट और शत्रुओं से रक्षा के लिए हनुमान जी का आह्वान करने वाला एक शक्तिशाली अवधी भक्ति पाठ।"
+  },
+  "38": {
+    "name_hi": "संकट मोचन हनुमानाष्टक",
+    "god_hi": "हनुमान जी",
+    "desc_en": "An emotive Awadhi Ashtak by Tulsidas, seeking Lord Hanuman's intervention to relieve devotees from all kinds of distress and sufferings.",
+    "desc_hi": "गोस्वामी तुलसीदास द्वारा रचित हनुमानाष्टक, जिसमें हनुमान जी से भक्तों के सभी संकटों और दुखों को दूर करने की प्रार्थना की गई है।"
+  },
+  "19": {
+    "name_hi": "विष्णु सहस्रनाम",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "A sacred Sanskrit stotram containing the one thousand names of Lord Vishnu, highlighting his supreme cosmic nature and attributes.",
+    "desc_hi": "भगवान विष्णु के एक हजार पवित्र नामों का संकलन वाला यह संस्कृत स्तोत्र उनके विराट स्वरूप और गुणों का वर्णन करता है।"
+  },
+  "28": {
+    "name_hi": "श्रीरामचन्द्र कृपालु भजु मन",
+    "god_hi": "श्रीराम",
+    "desc_en": "Composed by the revered saint Tulsidas, this sublime Awadhi stuti praises the lotus-eyed beauty and boundless compassion of Lord Rama. Chanting it purifies the mind, destroys worldly fears, and awakens deep, loving devotion for the Lord.",
+    "desc_hi": "संत तुलसीदास द्वारा रचित यह पावन अवधी स्तुति भगवान श्रीराम के कमल रूपी अंगों और उनकी असीम कृपा का गुणगान करती है। इसके पाठ से मन शुद्ध होता है, संसार के भय नष्ट होते हैं और भगवान के प्रति गाढ़ भक्ति जागृत होती है।"
+  },
+  "11": {
+    "name_hi": "दुर्गा चालीसा",
+    "god_hi": "माँ दुर्गा",
+    "desc_en": "This devotional forty-verse hymn dedicated to Goddess Durga invokes her divine protection and fierce grace. Reciting it removes obstacles, grants immense inner strength, and fills the devotee's life with peace and prosperity.",
+    "desc_hi": "माँ दुर्गा को समर्पित यह चालीस छंदों का स्तोत्र उनकी दिव्य रक्षा और अनुकंपा का आह्वान करता है। इसके पाठ से सभी बाधाएँ दूर होती हैं, आंतरिक शक्ति प्राप्त होती है और भक्त का जीवन शांति व समृद्धि से भर जाता है।"
+  },
+  "30": {
+    "name_hi": "शिव चालीसा",
+    "god_hi": "भगवान शिव",
+    "desc_en": "Authored by Ayodhyadas, this forty-verse devotional poem glorifies Lord Shiva's benevolent, ascetic, and forgiving nature. Regular recitation brings mental tranquility, liberates the soul from sorrows, and bestows the ultimate grace of Mahadev.",
+    "desc_hi": "अयोध्यादास द्वारा रचित यह चालीस छंदों की स्तुति भगवान शिव के कल्याणकारी, त्यागी और क्षमाशील स्वरूप का गुणगान करती है। इसका नित्य पाठ करने से मानसिक शांति मिलती है, दुखों का नाश होता है और महादेव की कृपा प्राप्त होती है।"
+  },
+  "29": {
+    "name_hi": "गणेश चालीसा",
+    "god_hi": "गणेश जी",
+    "desc_en": "This revered forty-verse stotra invokes Lord Ganesha, the remover of obstacles and bestower of wisdom. Reciting it before any new endeavor ensures success, dispels negativity, and fills the home with auspiciousness.",
+    "desc_hi": "विघ्नहर्ता और बुद्धि के दाता भगवान गणेश को समर्पित यह चालीस पंक्तियों का पवित्र स्तोत्र है। किसी भी नए कार्य से पहले इसके पाठ से सफलता मिलती है, नकारात्मकता दूर होती है और घर में सुख-समृद्धि का वास होता है।"
+  },
+  "17": {
+    "name_hi": "सरस्वती वंदना",
+    "god_hi": "माँ सरस्वती",
+    "desc_en": "This classical Sanskrit invocation celebrates Goddess Saraswati, the embodiment of purity, wisdom, and the arts, dressed in white and seated on a lotus. Reciting it bestows clarity of intellect, eloquence, and success in learning.",
+    "desc_hi": "श्वेत वस्त्र धारण करने वाली और कमल पर आसीन, ज्ञान, कला एवं पवित्रता की देवी माँ सरस्वती की यह प्रसिद्ध संस्कृत वंदना है। इसके पाठ से बुद्धि की निर्मलता, वाक्पटुता और विद्या में अपार सफलता प्राप्त होती है।"
+  },
+  "40": {
+    "name_hi": "रघुपति राघव राजा राम",
+    "god_hi": "श्रीराम",
+    "desc_en": "A deeply cherished traditional bhajan celebrating Lord Rama and Mother Sita as the purifiers of the fallen and the refuge of all devotees. Singing it fosters universal harmony, inner peace, and constant remembrance of the Divine.",
+    "desc_hi": "पतितों को पावन करने वाले और भक्तों के प्रिय भगवान श्रीराम और माता सीता को समर्पित यह एक अत्यंत प्रिय पारंपरिक भजन है। इसे गाने से सर्वधर्म समभाव, आंतरिक शांति और ईश्वर का निरंतर स्मरण बना रहता है।"
+  },
+  "27": {
+    "name_hi": "अम्बे तू है जगदम्बे काली",
+    "god_hi": "माँ दुर्गा",
+    "desc_en": "This vibrant and soul-stirring aarti praises the fierce and compassionate forms of Goddess Durga, invoking her divine motherly love. Singing it during worship unites devotees in joyous devotion and secures the Mother's protective embrace.",
+    "desc_hi": "माँ दुर्गा के रौद्र और करुणामय स्वरूपों का वंदन करने वाली यह एक अत्यंत भावपूर्ण और प्रसिद्ध आरती है। पूजा के दौरान इसे गाने से भक्तों में सामूहिक भक्ति जागृत होती है और माँ की छत्रछाया व कृपा प्राप्त होती है।"
+  },
+  "98": {
+    "name_hi": "ॐ नमो भगवते वासुदेवाय",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "This sacred twelve-syllable (Dvadasakshari) mantra from the Bhagavata tradition is a direct salutation to Lord Vasudeva or Vishnu. Chanting it purifies the consciousness, fosters surrender, and leads the seeker toward liberation and eternal peace.",
+    "desc_hi": "भागवत परंपरा का यह अत्यंत पवित्र द्वादशाक्षर मंत्र भगवान वासुदेव यानी श्री विष्णु को नमन करता है। इसके जाप से चेतना शुद्ध होती है, समर्पण का भाव जागता है और साधक को मुक्ति तथा परम शांति की प्राप्ति होती है।"
+  },
+  "99": {
+    "name_hi": "ॐ गं गणपतये नमः",
+    "god_hi": "गणेश जी",
+    "desc_en": "This foundational Ganesha Beej Mantra invokes Lord Ganapati to clear all obstacles from the spiritual and material paths. Chanting it bestows supreme concentration, intellect, and auspicious beginnings.",
+    "desc_hi": "यह भगवान गणेश का मूल बीज मंत्र है जो आध्यात्मिक और भौतिक मार्ग की समस्त बाधाओं को दूर करने के लिए उनका आह्वान करता है। इसके स्मरण से एकाग्रता, बुद्धि और हर कार्य में शुभ शुरुआत का आशीर्वाद मिलता है।"
+  },
+  "64": {
+    "name_hi": "कर्पूरगौरं करुणावतारम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "This profound Yajur Vedic stuti describes Lord Shiva as pure as camphor, the embodiment of compassion, and the very essence of existence residing in the devotee's heart. Meditating upon it destroys inner darkness and instills ultimate spiritual peace.",
+    "desc_hi": "कपूर जैसे गौर वर्ण, करुणा के अवतार और संसार के सार भगवान शिव को समर्पित यह अत्यंत गहन स्तुति उनके भक्त के हृदय में निवास करने का भाव जगाती है। इसका ध्यान करने से आंतरिक अंधकार मिटता है और परम आध्यात्मिक शांति की प्राप्ति होती है।"
+  },
+  "65": {
+    "name_hi": "सर्वमङ्गलमाङ्गल्ये स्तोत्रम्",
+    "god_hi": "माँ दुर्गा",
+    "desc_en": "This revered Sanskrit stuti from the Devi Mahatmyam praises Goddess Durga as the source of all auspiciousness, creation, and liberation. Chanting it invokes the Divine Mother's supreme grace, bestowing inner strength, protection, and ultimate peace.",
+    "desc_hi": "देवी माहात्म्य से लिया गया यह पवित्र संस्कृत स्तोत्र सभी प्रकार के मंगल, सृजन और मुक्ति की दात्री माँ दुर्गा की वंदना करता है। इसके पाठ से भगवती की कृपा प्राप्त होती है, जिससे साधक को आंतरिक शक्ति, सुरक्षा और परम शांति की प्राप्ति होती है।"
+  },
+  "18": {
+    "name_hi": "णवकार मन्त्र",
+    "god_hi": "जैन प्रार्थना",
+    "desc_en": "This supreme Jain mantra reveres the five supreme spiritual entities—Arihants, Siddhas, Acharyas, Upadhyayas, and all Sadhus—without naming any specific individual. Reciting it destroys all sins, brings supreme auspiciousness, and guides the soul toward ultimate liberation.",
+    "desc_hi": "यह जैन धर्म का महामंत्र है जो अरिहंत, सिद्ध, आचार्य, उपाध्याय और साधु—इन पाँच परमेष्ठियों को नमन करता है। इसके स्मरण मात्र से सभी पापों का नाश होता है, परम मंगल की प्राप्ति होती है और आत्मा मोक्ष मार्ग की ओर अग्रसर होती है।"
+  },
+  "67": {
+    "name_hi": "त्वमेव माता च पिता त्वमेव",
+    "god_hi": "भगवान (सर्वेश्वर)",
+    "desc_en": "This beautiful Sanskrit prayer surrenders all earthly relationships and dependencies entirely to the Supreme Lord, recognizing Him as mother, father, friend, and ultimate refuge. It fosters deep surrender, humility, and the realization of God as the sole support of one's existence.",
+    "desc_hi": "यह सुंदर संस्कृत प्रार्थना समस्त सांसारिक संबंधों और आश्रयों को परमात्मा में समर्पित करती है, उन्हें ही माता, सखा और सर्वस्व मानती है। इसके गायन से साधक में गाढ़ समर्पण, विनम्रता और ईश्वर के प्रति अनन्य प्रेम की भावना जागृत होती है।"
+  },
+  "108": {
+    "name_hi": "असतो मा सद्गमय मन्त्रः",
+    "god_hi": "भगवान (सर्वेश्वर)",
+    "desc_en": "Originating from the Brihadaranyaka Upanishad, this profound Vedic mantra is a universal prayer guiding humanity from untruth to truth, darkness to light, and death to immortality. Chanting it purifies the mind, removes ignorance, and awakens the eternal spiritual consciousness.",
+    "desc_hi": "बृहदारण्यक उपनिषद से लिया गया यह अतीव गंभीर वैदिक मंत्र मनुष्य को असत्य से सत्य, अंधकार से प्रकाश और मृत्यु से अमरत्व की ओर ले जाने की सार्वभौमिक प्रार्थना है। इसके जप से मन शुद्ध होता है, अज्ञान का नाश होता है और आत्मचेतना जागृत होती है।"
+  },
+  "109": {
+    "name_hi": "सर्वे भवन्तु सुखिनः प्रार्थना",
+    "god_hi": "भगवान (सर्वेश्वर)",
+    "desc_en": "This ancient Vedic prayer embodies the highest Sanatana ideal of universal welfare, wishing health, happiness, peace, and freedom from sorrow for all living beings. Chanting it expands the heart with boundless compassion, promoting global harmony and spiritual oneness.",
+    "desc_hi": "यह प्राचीन वैदिक प्रार्थना समस्त जीवमात्र के कल्याण, सुख, स्वास्थ्य और दुखों से मुक्ति की कामना करती है, जो सनातन संस्कृति की वसुधैव कुटुंबकम की भावना को दर्शाती है। इसके पाठ से हृदय में असीम करुणा और वैश्विक सद्भाव का विस्तार होता है।"
+  },
+  "106": {
+    "name_hi": "सह नाववतु मन्त्रः",
+    "god_hi": "भगवान (सर्वेश्वर)",
+    "desc_en": "This sacred Vedic invocation from the Upanishads is chanted by teachers and students together to seek divine protection, shared nourishment, vigor, and brilliant intellect in study without mutual discord. It fosters harmony, cooperation, and blessed focus in the pursuit of supreme knowledge.",
+    "desc_hi": "उपनिषदों से लिया गया यह पवित्र वैदिक मंत्र गुरु और शिष्य द्वारा सह-अध्ययन और ज्ञान प्राप्ति के लिए ईश्वर से सुरक्षा, ऊर्जा तथा आपसी प्रेम की कामना हेतु गाया जाता है। इससे विद्या प्राप्ति के मार्ग में एकाग्रता, परस्पर सद्भाव और दिव्यता की अनुभूति होती है।"
+  },
+  "113": {
+    "name_hi": "कराग्रे वसते लक्ष्मीः प्रातर्दर्शनम्",
+    "god_hi": "लक्ष्मी, सरस्वती और गोविन्द",
+    "desc_en": "This traditional morning prayer involves gazing at one's palms upon waking, invoking Goddess Lakshmi, Goddess Saraswati, and Lord Govind to bless one's wealth, wisdom, and righteous actions throughout the day. Starting the morning with this verse cultivates gratitude, mindfulness, and divine remembrance.",
+    "desc_hi": "यह पारंपरिक प्रातर्दर्शन श्लोक जागने पर हथेलियों के दर्शन करते हुए माँ लक्ष्मी, माँ सरस्वती और भगवान गोविंद का स्मरण कराता है ताकि पूरा दिन धन, विवेक और सत्कर्म में बीते। इस प्रातःस्मरणीय श्लोक से मन में कृतज्ञता और भगवत्स्मरण का भाव बना रहता है।"
+  },
+  "116": {
+    "name_hi": "शान्ताकारं भुजगशयनम् स्तोत्रम्",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "This profound Sanskrit stuti from the Puranas describes the serene, cosmic form of Lord Vishnu, who rests on the serpent Shesha and is meditated upon by great yogis. Reciting it dispels the fear of worldly existence (bhava-bhaya) and brings profound peace, devotion, and divine protection.",
+    "desc_hi": "पुराणों से लिया गया यह सुंदर संस्कृत स्तोत्र भगवान विष्णु के शांत, अनंत और योगियों द्वारा ध्यानगम्य स्वरूप का वर्णन करता है। इसके पाठ से संसार के भय और दुखों का नाश होता है तथा साधक को अगाध शांति एवं विष्णु भक्ति की प्राप्ति होती है।"
+  },
+  "110": {
+    "name_hi": "पूर्णमदः पूर्णमिदम् मन्त्रः",
+    "god_hi": "भगवान (सर्वेश्वर)",
+    "desc_en": "This profound invocation from the Isha and Brihadaranyaka Upanishads expounds the absolute nature of the Supreme Brahman, affirming that the infinite emerges from the infinite and yet remains infinite. Contemplating this truth dissolves illusions of duality, bestowing ultimate realization of cosmic wholeness and peace.",
+    "desc_hi": "ईश और बृहदारण्यक उपनिषद का यह गूढ़ मंत्र परम ब्रह्म की पूर्णता का प्रतिपादन करता है, जिसके अनुसार पूर्ण से पूर्ण की उत्पत्ति होने पर भी पूर्णता ही शेष रहती है। इसके मनन से द्वैत का भ्रम मिटता है और साधक को संपूर्ण ब्रह्मांड की अद्वैत एकता का बोध होता है।"
+  },
+  "107": {
+    "name_hi": "श्री कृष्ण चालीसा",
+    "god_hi": "भगवान श्रीकृष्ण",
+    "desc_en": "Composed in devotional Hindi verse, this popular chalisa glorifies the divine leelas, beauty, and compassionate nature of Lord Krishna, the dark-hued cowherd of Vrindavan. Regular recitation brings joy, dissolves sorrow, and deepens fervent surrender and prema-bhakti toward Banke Bihari.",
+    "desc_hi": "ब्रज के नन्दकुमार भगवान श्रीकृष्ण की सुंदर लीलाओं, रूप-सौंदर्य और भक्तों पर उनकी कृपा का गुणगान करने वाली यह अत्यंत लोकप्रिय चालीसा है। इसके नित्य पाठ से भक्तों के कष्ट दूर होते हैं, मन को आनंद मिलता है और बांकेबिहारी के चरणों में अनन्य प्रेम व भक्ति बढ़ती है।"
+  },
+  "51": {
+    "name_hi": "श्री राम चालीसा",
+    "god_hi": "श्री राम जी",
+    "desc_en": "Composed in devotion to Lord Rama, this revered forty-verse hymn glorifies His noble virtues and boundless compassion. Reciting it bestows divine protection, inner peace, and steadfast devotion upon the seeker.",
+    "desc_hi": "भगवान श्री राम को समर्पित यह चालीस छंदों का पवित्र काव्य उनकी महिमा और करुणा का गुणगान करता है। इसका पाठ करने से साधक को दिव्य सुरक्षा, आंतरिक शांति और अटूट भक्ति की प्राप्ति होती है।"
+  },
+  "47": {
+    "name_hi": "श्रीरामरक्षास्तोत्रम्",
+    "god_hi": "श्री राम जी",
+    "desc_en": "Authored by the sage Budhakoushika, this powerful Sanskrit stotram invokes Lord Rama as an impenetrable shield of divine armor. Chanting it shields the devotee from all fears, adversity, and illness while granting supreme courage.",
+    "desc_hi": "ऋषि बुधकौशिक द्वारा रचित यह शक्तिशाली संस्कृत स्तोत्र भगवान श्री राम को दिव्य रक्षाकवच के रूप में स्मरण करता है। इसका पाठ करने से भक्त सभी प्रकार के भय, संकट और रोगों से सुरक्षित रहता है तथा परम साहस की प्राप्ति होती है।"
+  },
+  "14": {
+    "name_hi": "संतोषी माता आरती",
+    "god_hi": "संतोष माता",
+    "desc_en": "This devotional a Aarti celebrates Goddess Santoshi, the embodiment of contentment, peace, and fulfillment. Singing her praises brings domestic harmony, contentment, and the graceful removal of all sorrows.",
+    "desc_hi": "यह भक्तिमय आरती संतोष, शांति और पूर्णता की प्रतीक माँ संतोषी की वंदना करती है। उनके गुणों का यह गान घर में सुख-शांति और संतोष लाता है तथा सभी दुखों का नाश करता है।"
+  },
+  "15": {
+    "name_hi": "श्री साईं बाबा आरती (आरती श्री साईं गुरुवर की)",
+    "god_hi": "श्री साईं बाबा",
+    "desc_en": "Dedicated to the revered saint Shirdi Sai Baba, this aarti expresses deep surrender and gratitude to the universal guru. Its recitation dispels sorrow and anxiety, enveloping the devotee in Sai's boundless grace and protection.",
+    "desc_hi": "शिरडी के पूज्य संत साईं बाबा को समर्पित यह आरती सार्वभौमिक गुरु के प्रति पूर्ण समर्पण और कृतज्ञता व्यक्त करती है। इसका पाठ करने से सभी दुख-दर्द दूर होते हैं और साधक पर बाबा की असीम कृपा बनी रहती है।"
+  },
+  "23": {
+    "name_hi": "भज गोविन्दम्",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "Composed by Adi Shankaracharya, this philosophical masterpiece awakens the soul from worldly illusions to seek the lotus feet of Govinda. It serves as a timeless reminder of life's transient nature and directs the mind toward ultimate liberation.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित यह दार्शनिक रचना जीव को सांसारिक मोह-माया से जगाकर गोविंद के चरण कमलों का स्मरण कराती है। यह जीवन की नश्वरता का बोध कराते हुए मन को मोक्ष की ओर अग्रसर करती है।"
+  },
+  "20": {
+    "name_hi": "आदित्य हृदय स्तोत्रम्",
+    "god_hi": "सूर्य देव",
+    "desc_en": "Recited by Sage Agastya to Lord Rama on the battlefield, this sublime stotram praises the life-giving Sun God, Surya. Chanting it fills the practitioner with immense vital energy, triumph over adversaries, and spiritual radiance.",
+    "desc_hi": "युद्धभूमि में ऋषि अगस्त्य द्वारा श्री राम को सुनाया गया यह उत्तम स्तोत्र सूर्य देव की महिमा का वर्णन करता है। इसका पाठ करने से साधक को अपार ऊर्जा, शत्रुओं पर विजय और आध्यात्मिक तेज की प्राप्ति होती है।"
+  },
+  "71": {
+    "name_hi": "महिषासुर मर्दिनी स्तोत्रम्",
+    "god_hi": "माँ दुर्गा",
+    "desc_en": "Written by Acharya Ramachandra Kavireshwara, this rhythmic Sanskrit hymn celebrates Goddess Durga's fierce triumph over the demon Mahishasura. It inspires courage, dispels inner negativity, and invokes the triumphant divine feminine energy.",
+    "desc_hi": "आचार्य रामचन्द्र कवीश्वर द्वारा रचित यह लयबद्ध संस्कृत स्तोत्र महाकाली माँ दुर्गा द्वारा महिषासुर के वध का उत्सव मनाता है। यह साधक में साहस भरता है, आंतरिक नकारात्मकता को दूर करता है और दिव्य शक्ति का आह्वान करता है।"
+  },
+  "22": {
+    "name_hi": "लिङ्गाष्टकम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "This eight-verse Sanskrit hymn praises the luminous Shiva Lingam, worshipped by gods and sages alike. Reciting it purifies the soul of past karmas and leads the devotee toward the eternal abode of Sadashiva.",
+    "desc_hi": "देवताओं और ऋषियों द्वारा पूजित पावन शिव लिंग को समर्पित यह अष्टक स्तोत्र अत्यंत महिमामशाली है। इसका नित्य पाठ करने से समस्त पापों का नाश होता है और साधक सदाशिव के परम धाम को प्राप्त होता है।"
+  },
+  "93": {
+    "name_hi": "रुद्राष्टकम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "Composed by the saint Tulsidas in his Ramcharitmanas, this profound stotram glorifies Lord Rudra's transcendental and compassionate form. Chanting it dissolves fear, sorrow, and ego while bestowing pure devotion to Shiva.",
+    "desc_hi": "संत तुलसीदास द्वारा रचित यह प्रगाढ़ स्तोत्र भगवान रुद्र के निराकार और कल्याणकारी स्वरूप की वंदना करता है। इसका पाठ करने से भय, शोक और अहंकार का नाश होता है तथा भगवान शिव की अनन्य भक्ति प्राप्त होती है।"
+  },
+  "60": {
+    "name_hi": "महालक्ष्मी अष्टकम्",
+    "god_hi": "महालक्ष्मी माँ",
+    "desc_en": "This sacred eight-verse prayer invokes Goddess Mahalakshmi, the bestower of wealth, auspiciousness, and spiritual prosperity. Reciting it removes poverty and grants material abundance alongside divine grace.",
+    "desc_hi": "ऐश्वर्य, सौभाग्य और आध्यात्मिक समृद्धि की प्रदात्री माँ महालक्ष्मी की वंदना करने वाला यह आठ श्लोकों का पवित्र स्तोत्र है। इसके पाठ से दरिद्रता दूर होती है और माता की कृपा से सुख-समृद्धि की प्राप्ति होती है।"
+  },
+  "21": {
+    "name_hi": "कनकधारा स्तोत्रम्",
+    "god_hi": "माँ लक्ष्मी",
+    "desc_en": "Composed by Adi Shankaracharya, this stotram praises Goddess Lakshmi and describes her benevolent sidelong glance that showers golden wealth and grace. Reciting it removes poverty and brings supreme prosperity and divine abundance to the devotee.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित यह स्तोत्र माँ लक्ष्मी की स्तुति करता है और उनकी कृपा दृष्टि"
+  },
+  "73": {
+    "name_hi": "शिव पञ्चाक्षर स्तोत्रम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "A famous stotram dedicated to Lord Shiva, composed by Adi Shankaracharya, praising the five sacred syllables (Na-Ma-Si-Va-Ya).",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित भगवान शिव को समर्पित एक प्रसिद्ध स्तोत्र, जो पाँच पवित्र अक्षरों (न-म-शि-वा-य) की महिमा का वर्णन करता है।"
+  },
+  "74": {
+    "name_hi": "निर्वाण षटकम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "A profound philosophical stotram by Adi Shankaracharya affirming the true nature of the self as pure consciousness and bliss (Shivoham).",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित एक गहन दार्शनिक स्तोत्र, जो जीव के शुद्ध चेतना और आनंद (शिवोऽहम्) स्वरूप का प्रतिपादन करता है।"
+  },
+  "25": {
+    "name_hi": "तुलसी माता आरती",
+    "god_hi": "तुलसी माता",
+    "desc_en": "A devotional hymn dedicated to Goddess Tulsi, sung during worship to seek health, prosperity, and spiritual well-being.",
+    "desc_hi": "स्वास्थ्य, समृद्धि और आध्यात्मिक कल्याण के लिए पूजा के दौरान गाई जाने वाली देवी तुलसी को समर्पित एक भक्ति आरती।"
+  },
+  "35": {
+    "name_hi": "गंगा आरती",
+    "god_hi": "गंगा माता",
+    "desc_en": "A revered prayer dedicated to Goddess Ganga, praising her purifying waters and seeking her divine blessings for fulfillment of desires.",
+    "desc_hi": "देवी गंगा को समर्पित एक पूजनीय प्रार्थना, जो उनके पवित्र जल की महिमा गाती है और मनोकामनाओं की पूर्ति के लिए आशीर्वाद मांगती है।"
+  },
+  "26": {
+    "name_hi": "शनि देव आरती",
+    "god_hi": "शनि देव",
+    "desc_en": "A devotional aarti dedicated to Lord Shani to appease the planet of justice and seek protection from hardships.",
+    "desc_hi": "न्याय के देवता शनि देव को प्रसन्न करने और कष्टों से रक्षा पाने के लिए गाई जाने वाली भक्ति आरती।"
+  },
+  "56": {
+    "name_hi": "शनि चालीसा",
+    "god_hi": "शनि देव",
+    "desc_en": "A 40-verse poetic prayer dedicated to Lord Shani to overcome obstacles, fears, and malefic planetary influences.",
+    "desc_hi": "बाधाओं, भय और ग्रहों के बुरे प्रभावों को दूर करने के लिए शनि देव को समर्पित 40 छंदों की एक काव्यात्मक प्रार्थना।"
+  },
+  "36": {
+    "name_hi": "खाटू श्याम आरती",
+    "god_hi": "खाटू श्याम बाबा",
+    "desc_en": "An affectionate aarti dedicated to Khatu Shyam Ji (Barbarika), praising his divine form and benevolent nature at his sacred shrine.",
+    "desc_hi": "खाटू धाम में विराजमान बाबा खाटू श्याम जी (बर्बरीक) के अलौकिक रूप और उनकी कृपा का गुणगान करने वाली आरती।"
+  },
+  "72": {
+    "name_hi": "बाँके बिहारी आरती",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A melodious aarti sung in praise of Lord Krishna in his child/youthful form as Banke Bihari of Vrindavan.",
+    "desc_hi": "वृंदावन के बाँके बिहारी रूप में भगवान कृष्ण की स्तुति में गाई जाने वाली एक मधुर आरती।"
+  },
+  "61": {
+    "name_hi": "मधुराष्टकम्",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A sweet composition by Sri Vallabhacharya describing the sweetness of everything associated with Lord Krishna.",
+    "desc_hi": "श्री वल्लभाचार्य द्वारा रचित एक मधुर रचना जिसमें भगवान कृष्ण से जुड़ी हर चीज़ की मिठास का वर्णन किया गया है।"
+  },
+  "41": {
+    "name_hi": "गोविन्द बोलो हरि गोपाल बोलो",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A sweet devotional bhajan dedicated to Lord Krishna, chanting His various divine names like Govind, Hari, Gopal, and Radha Raman.",
+    "desc_hi": "भगवान कृष्ण को समर्पित एक मधुर भजन, जिसमें गोविंद, हरि, गोपाल और राधा रमन जैसे उनके विभिन्न दिव्य नामों का संकीर्तन किया जाता है।"
+  },
+  "103": {
+    "name_hi": "दामोदर अष्टकम",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "A sacred eight-verse Sanskrit prayer describing the childhood pastimes of Lord Krishna and His binding by Mother Yashoda.",
+    "desc_hi": "भगवान कृष्ण की बाल लीलाओं और माता यशोदा द्वारा उन्हें बांधे जाने की घटना का वर्णन करने वाला एक पवित्र आठ-श्लोकी संस्कृत स्तोत्र।"
+  },
+  "101": {
+    "name_hi": "शेंदुर लाल चढ़ायो",
+    "god_hi": "गणेश जी",
+    "desc_en": "A vibrant and popular aarti dedicated to Lord Ganesha, praising His glory, appearance, and fondness for Laddus.",
+    "desc_hi": "भगवान गणेश को समर्पित एक लोकप्रिय और ऊर्जावान आरती, जिसमें उनकी महिमा, रूप और लड्डुओं के प्रति प्रेम का गुणगान किया जाता है।"
+  },
+  "94": {
+    "name_hi": "संकट नाशन गणेश स्तोत्रम्",
+    "god_hi": "गणेश जी",
+    "desc_en": "A powerful stotram from Narada Purana chanted to remove all obstacles and bestow health, wealth, and wisdom.",
+    "desc_hi": "सभी बाधाओं को दूर करने और आयु, काम तथा अर्थ की सिद्धि के लिए नारद पुराण से लिया गया एक शक्तिशाली गणेश स्तोत्र।"
+  },
+  "95": {
+    "name_hi": "शिव मानस पूजा",
+    "god_hi": "भगवान शिव",
+    "desc_en": "A devotional hymn composed by Adi Shankaracharya for mentally offering elaborate worship and devotion to Lord Shiva.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित एक भक्तिमय स्तोत्र, जिसके माध्यम से मानसिक रूप से भगवान शिव की विस्तृत पूजा और अर्चना की जाती है।"
+  },
+  "104": {
+    "name_hi": "दुर्गा सप्तश्लोकी",
+    "god_hi": "दुर्गा माँ",
+    "desc_en": "A concise collection of seven essential verses from the Durga Saptashati, invoked for Goddess Durga's blessings and protection.",
+    "desc_hi": "माता दुर्गा के आशीर्वाद और रक्षा के लिए 'दुर्गा सप्तशती' से लिए गए सात अत्यंत महत्वपूर्ण श्लोकों का संग्रह।"
+  },
+  "115": {
+    "name_hi": "गजाननं भूतगण आदि सेवितम्",
+    "god_hi": "गणेश जी",
+    "desc_en": "A famous Sanskrit prayer dedicated to Lord Ganesha, saluting the remover of obstacles who is served by the Gana hosts.",
+    "desc_hi": "विघ्नहर्ता भगवान गणेश को वंदन करने वाला एक प्रसिद्ध संस्कृत श्लोक, जिनकी सेवा भूतगण करते हैं।"
+  },
+  "66": {
+    "name_hi": "गुरु वंदना",
+    "god_hi": "गुरु",
+    "desc_en": "A traditional Sanskrit prayer expressing reverence to the Guru, who is revered as Brahma, Vishnu, Shiva, and the Supreme Brahman.",
+    "desc_hi": "गुरु के प्रति सम्मान व्यक्त करने वाला पारंपरिक संस्कृत मंत्र, जिसमें गुरु को ब्रह्मा, विष्णु, शिव और परब्रह्म के रूप में नमन किया जाता है।"
+  },
+  "112": {
+    "name_hi": "ब्रह्मार्पणम् (भोजन मंत्र)",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "The traditional Vedic meal prayer from the Bhagavad Gita, offered to the Supreme Lord before partaking in food.",
+    "desc_hi": "श्रीमद्भागवत गीता से लिया गया पारंपरिक वैदिक भोजन मंत्र, जिसे भोजन ग्रहण करने से पहले भगवान को समर्पित किया जाता है।"
+  },
+  "111": {
+    "name_hi": "शांति पाठ (ॐ द्यौः शान्तिः)",
+    "god_hi": "परमेश्वर",
+    "desc_en": "A profound Vedic peace chant from the Upanishads invoking peace across the universe, nature, and within oneself.",
+    "desc_hi": "संपूर्ण ब्रह्मांड, प्रकृति और आत्मिक शांति के लिए उपनिषदों से लिया गया एक गहरा वैदिक शांति मंत्र।"
+  },
+  "114": {
+    "name_hi": "समुद्रवसने देवि स्तोत्रम्",
+    "god_hi": "भूमि देवी",
+    "desc_en": "This traditional morning prayer is dedicated to Mother Earth, seeking her forgiveness for treading upon her sacred body. Chanting it fosters deep reverence for nature and cultivates a mindful, grateful attitude toward creation.",
+    "desc_hi": "यह पारंपरिक प्रातःस्मरणीय प्रार्थना भूमि देवी को समर्पित है, जो उनके वक्ष पर पैर रखने के लिए क्षमा मांगती है। इसके जाप से प्रकृति के प्रति अगाध श्रद्धा और कृतज्ञता की भावना जागृत होती है।"
+  },
+  "92": {
+    "name_hi": "आरती श्री रामायण जी की",
+    "god_hi": "राम जी",
+    "desc_en": "A devotional aarti dedicated to the epic Ramayana and Sita-Ram, praised by sages like Narada and Valmiki.",
+    "desc_hi": "रामायण ग्रंथ और सिया-राम की महिमा में गाई जाने वाली पवित्र आरती, जिसे नारद और वाल्मीकि जैसे मुनि भी गाते हैं।"
+  },
+  "96": {
+    "name_hi": "गायत्री आरती",
+    "god_hi": "गायत्री माता",
+    "desc_en": "A devotional prayer dedicated to Goddess Gayatri, the mother of all Vedas, seeking guidance on the righteous path.",
+    "desc_hi": "वेदमाता गायत्री की स्तुति में समर्पित यह आरती, सद्मार्ग पर चलने की प्रेरणा देती है।"
+  },
+  "42": {
+    "name_hi": "सत्यनारायण आरती",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "A sacred hymn dedicated to Lord Satyanarayan, an incarnation of Lord Vishnu, performed to seek blessings and prosperity.",
+    "desc_hi": "भगवान विष्णु के स्वरूप सत्यनारायण देव की यह आरती सुख, शांति और समृद्धि की प्राप्ति के लिए गाई जाती है।"
+  },
+  "43": {
+    "name_hi": "सरस्वती आरती",
+    "god_hi": "सरस्वती माँ",
+    "desc_en": "A prayer to Goddess Saraswati, the deity of knowledge, music, art, and wisdom, seeking enlightenment.",
+    "desc_hi": "ज्ञान, संगीत और कला की देवी माँ सरस्वती की यह आरती बुद्धि और विद्या प्राप्ति के लिए समर्पित है।"
+  },
+  "50": {
+    "name_hi": "राधा चालीसा",
+    "god_hi": "राधा रानी",
+    "desc_en": "A devotional poem consisting of forty verses dedicated to Radha Rani, the beloved of Lord Krishna, symbolizing divine love.",
+    "desc_hi": "श्री राधा रानी की भक्ति में रचित यह चालीस छंदों का पाठ, प्रेम और भक्ति का प्रतीक है।"
+  },
+  "62": {
+    "name_hi": "आरती युगल किशोर की",
+    "god_hi": "राधा कृष्ण",
+    "desc_en": "A beautiful Aarti dedicated to the divine couple, Radha and Krishna, praising their eternal beauty and love.",
+    "desc_hi": "राधा-कृष्ण के युगल स्वरूप की स्तुति में गाई जाने वाली यह आरती उनके दिव्य सौंदर्य और प्रेम का वर्णन करती है।"
+  },
+  "34": {
+    "name_hi": "नवग्रह स्तोत्रम्",
+    "god_hi": "नवग्रह",
+    "desc_en": "A powerful Sanskrit hymn dedicated to the nine celestial bodies (Navagraha) to seek their favorable influence and blessings.",
+    "desc_hi": "नौ ग्रहों की शांति और उनकी कृपा प्राप्त करने के लिए समर्पित यह एक अत्यंत प्रभावशाली संस्कृत स्तोत्र है।"
+  },
+  "79": {
+    "name_hi": "बिल्वाष्टकम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "A sacred hymn dedicated to Lord Shiva, describing the significance of offering the Bilva leaf during worship.",
+    "desc_hi": "भगवान शिव को समर्पित यह स्तोत्र बिल्व पत्र के महत्व और शिव पूजा की महिमा का वर्णन करता है।"
+  },
+  "80": {
+    "name_hi": "कालभैरवाष्टकम्",
+    "god_hi": "भैरव जी",
+    "desc_en": "A powerful stotram dedicated to Lord Kalabhairava, the fierce manifestation of Lord Shiva, to remove fear and obstacles.",
+    "desc_hi": "भगवान शिव के रौद्र रूप कालभैरव की स्तुति में रचित यह स्तोत्र भय और बाधाओं को दूर करने वाला है।"
+  },
+  "46": {
+    "name_hi": "अन्नपूर्णा स्तोत्रम्",
+    "god_hi": "अन्नपूर्णा माता",
+    "desc_en": "Composed by Adi Shankaracharya, this revered Sanskrit stotram praises Goddess Annapurna as the supreme provider of nourishment and spiritual liberation. Chanting it brings abundance, inner peace, and the grace of the divine mother to the devotee's household.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित यह पावन स्तोत्र माँ अन्नपूर्णा की वंदना करता है जो संपूर्ण जगत को पोषण और मुक्ति प्रदान करती हैं। इसके पाठ से घर में सुख-समृद्धि, अन्न-धन की कभी कमी नहीं होती और माता की असीम कृपा प्राप्त होती है।"
+  },
+  "81": {
+    "name_hi": "गणेश पञ्चरत्नम्",
+    "god_hi": "गणेश जी",
+    "desc_en": "Written by Adi Shankaracharya, this five-verse Sanskrit hymn glorifies Lord Ganesha as the remover of obstacles and bestower of supreme bliss. Reciting it daily bestows intellect, auspiciousness, and spiritual clarity.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित यह पाँच श्लोकों का दिव्य स्तोत्र विघ्नहर्ता भगवान गणेश की महिमा का गान करता है। इसका प्रतिदिन पाठ करने से बुद्धि, विवेक, और सभी कार्यों में सिद्धि प्राप्त होती है।"
+  },
+  "82": {
+    "name_hi": "कृष्णाष्टकम्",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "This devotional Sanskrit octet extols the divine beauty, playful nature, and supreme grace of Lord Krishna, the universal preceptor. Chanting these eight verses fills the heart with pure devotion and divine love.",
+    "desc_hi": "यह अष्टक भगवान श्रीकृष्ण के दिव्य सौंदर्य, बालरूप और जगतगुरु स्वरूप का अत्यंत सुंदर गुणगान करता है। इन आठ श्लोकों के सस्वर पाठ से हृदय में भगवान के प्रति शुद्ध भक्ति और प्रेम का संचार होता है।"
+  },
+  "83": {
+    "name_hi": "श्री हरि स्तोत्रम्",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "This profound Sanskrit hymn praises Lord Vishnu as the sustainer of the universe, destroyer of fear, and refuge of devotees. Reciting it instills deep peace, removes worldly sorrows, and invokes divine protection.",
+    "desc_hi": "यह दिव्य स्तोत्र जगत के पालनहार, भक्तों के रक्षक और समस्त भयों का नाश करने वाले भगवान विष्णु की स्तुति करता है। इसके स्मरण मात्र से मन को शांति मिलती है और भगवान की कृपा प्राप्त होती है।"
+  },
+  "84": {
+    "name_hi": "भवान्यष्टकम्",
+    "god_hi": "माँ दुर्गा",
+    "desc_en": "Composed by Adi Shankaracharya, this powerful Sanskrit stotram is a sincere surrender to Goddess Bhavani, acknowledging human helplessness without divine grace. Reciting it burns away worldly attachments and grants ultimate refuge at the Mother's feet.",
+    "desc_hi": "आदि शंकराचार्य द्वारा रचित यह मार्मिक स्तोत्र माँ भवानी के चरणों में पूर्ण समर्पण भाव व्यक्त करता है। इसके पाठ से सांसारिक मोह-माया समाप्त होती है और माँ की शरण में मोक्षदायिनी शांति मिलती है।"
+  },
+  "105": {
+    "name_hi": "श्री रामाष्टकम्",
+    "god_hi": "राम जी",
+    "desc_en": "This inspiring Sanskrit octet honors Lord Rama as the supreme cleanser of sins, dispeller of fear, and delight of his devotees' hearts. Chanting it fosters mental peace, steadfast devotion, and protection from all tribulations.",
+    "desc_hi": "यह पावन अष्टक समस्त पापों का नाश करने वाले और भक्तों के दुखों को हरने वाले भगवान राम की स्तुति करता है। इसके पाठ से मन को शांति, भय से मुक्ति और प्रभु की अनन्य भक्ति प्राप्त होती है।"
+  },
+  "76": {
+    "name_hi": "भए प्रगट कृपाला",
+    "god_hi": "राम जी",
+    "desc_en": "Excerpted from Tulsidas's Ramcharitmanas, this Awadhi stuti celebrates the divine advent of Lord Rama in Ayodhya to the immense joy of Kausalya and the sages. Reciting it evokes the festive bliss of Rama Navami and fills the heart with pure devotion.",
+    "desc_hi": "गोस्वामी तुलसीदास जी द्वारा रचित यह रामचरितमानस की प्रसिद्ध स्तुति भगवान राम के प्राकट्य और उनके दिव्य रूप का वर्णन करती है। इसके गान से हृदय में असीम आनंद और प्रभु के प्रति गाढ़ प्रेम जागृत होता है।"
+  },
+  "75": {
+    "name_hi": "ठुमक चलत रामचन्द्र",
+    "god_hi": "राम जी",
+    "desc_en": "Composed by Sant Tulsidas in Awadhi, this sweet bhajan tenderly describes child Rama's playful footsteps and tinkling anklets in Ayodhya. Singing it evokes maternal affection (Vatsalya Bhava) and divine joy in the devotee's heart.",
+    "desc_hi": "संत तुलसीदास जी द्वारा रचित यह प्यारा भजन बाल रूप में श्रीराम के थुमक-थुमक चलने और पैंजनियों की मधुर आवाज का वर्णन करता है। इसे गाने से भगवान के प्रति वात्सल्य भाव और परमानंद की प्राप्ति होती है।"
+  },
+  "88": {
+    "name_hi": "मंगल भवन अमंगल हारी",
+    "god_hi": "राम जी",
+    "desc_en": "This famous chaupai from the Ramcharitmanas invokes Lord Rama as the harbinger of auspiciousness and destroyer of all misfortunes. Chanting this verse brings peace, harmony, and divine grace into daily life.",
+    "desc_hi": "रामचरितमानस की यह अत्यंत प्रसिद्ध चौपाई भगवान श्रीराम को सभी मंगलों का मूल और अमंगलों का नाश करने वाला मानती है। इसके नित्य स्मरण से जीवन में शांति, कल्याण और प्रभु का आशीर्वाद बना रहता है।"
+  },
+  "90": {
+    "name_hi": "गीता ध्यानम्",
+    "god_hi": "भगवान कृष्ण",
+    "desc_en": "This classical Sanskrit prelude invokes the divine wisdom of the Bhagavad Gita, spoken by Lord Krishna to Arjuna and compiled by Sage Vyasa. Reciting it before studying the Gita purifies the mind and prepares the seeker for profound spiritual understanding.",
+    "desc_hi": "श्रीमद्भागवत गीता के अध्ययन से पूर्व पढ़ा जाने वाला यह मंगलाचरण भगवान कृष्ण और महर्षि व्यास को नमन करता है। इसके पाठ से चित्त शुद्ध होता है और गीता के ज्ञान को समझने की बुद्धि प्राप्त होती है।"
+  },
+  "68": {
+    "name_hi": "सूर्य आरती",
+    "god_hi": "सूर्य देव",
+    "desc_en": "This renowned devotional hymn dedicated to Lord Surya is chanted to invoke the blessings of the cosmic life-giver and dispeller of darkness. Reciting this aarti brings vitality, health, and spiritual radiance to the devotee's life.",
+    "desc_hi": "भगवान सूर्य को समर्पित यह प्रसिद्ध आरती जीवनदाता और अंधकार के नाशक सूर्य देव का आशीर्वाद पाने के लिए गाई जाती है। इस आरती के पाठ से साधक के जीवन में ऊर्जा, स्वास्थ्य और आध्यात्मिक तेज का संचार होता है।"
+  },
+  "55": {
+    "name_hi": "सूर्य चालीसा",
+    "god_hi": "सूर्य देव",
+    "desc_en": "Composed in devotion to the celestial luminary Surya Dev, this forty-verse hymn glorifies His divine attributes, radiant chariot, and grace. Regular recitation bestows courage, clarity of mind, and liberation from chronic ailments.",
+    "desc_hi": "आकाशीय प्रकाश पुंज सूर्य देव को समर्पित यह चालीस छंदों का स्त्रोत उनकी दिव्य विशेषताओं, तेजस्वी रथ और कृपा का गुणगान करता है। इसका नियमित पाठ साहस, मानसिक स्पष्टता और दीर्घकालिक रोगों से मुक्ति प्रदान करता है।"
+  },
+  "33": {
+    "name_hi": "सूर्याष्टकम्",
+    "god_hi": "सूर्य देव",
+    "desc_en": "Composed in Sanskrit, this sacred octet praises Lord Surya, the primordial deity riding the seven-horsed chariot, seeking His benevolent grace. Chanting this stotram eliminates ignorance, infuses divine energy, and ensures overall well-being.",
+    "desc_hi": "संस्कृत में रचित यह पवित्र अष्टक सात घोड़ों के रथ पर आसीन आदिदेव भगवान सूर्य की स्तुति कर उनकी कृपा की प्रार्थना करता है। इस स्तोत्र के पाठ से अज्ञान का नाश होता है, दिव्य ऊर्जा की प्राप्ति होती है और समग्र कल्याण सुनिश्चित होता है।"
+  },
+  "37": {
+    "name_hi": "काली माता आरती",
+    "god_hi": "माँ काली",
+    "desc_en": "This passionate devotional song honours Goddess Mahakali, the fierce embodiment of divine energy who vanquishes evil and protects Her children. Singing this aarti invokes Her fierce compassion, granting fearlessness and spiritual strength to overcome obstacles.",
+    "desc_hi": "आदिशक्ति महाकाली को समर्पित यह भावपूर्ण आरती बुराई का नाश करने वाली और अपने भक्तों की रक्षा करने वाली माँ के स्वरूप का वंदन करती है। इसे गाने से उनकी करुणामयी शक्ति प्राप्त होती है, जो साधक को निर्भय बनाती है और बाधाओं को दूर करती है।"
+  },
+  "69": {
+    "name_hi": "वैष्णो देवी आरती",
+    "god_hi": "वैष्णो देवी",
+    "desc_en": "Dedicated to the primordial mother Vaishno Devi, this aarti praises Her divine abode in the Trikuta mountains and Her boundless grace. Reciting this hymn brings peace of mind, fulfills righteous desires, and strengthens devotion to the Divine Mother.",
+    "desc_hi": "आदि शक्ति माँ वैष्णो देवी को समर्पित यह आरती त्रिकूट पर्वत पर उनके दिव्य धाम और उनकी असीम कृपा का गुणगान करती है। इस स्तुति के गान से मन को शांति मिलती है, धर्मसम्मत इच्छाएं पूरी होती हैं और देवी माँ के प्रति भक्ति दृढ़ होती है।"
+  },
+  "70": {
+    "name_hi": "बृहस्पति देव आरती",
+    "god_hi": "भगवान बृहस्पति",
+    "desc_en": "This devotional aarti honors Lord Brihaspati, the preceptor of the gods and bestower of wisdom, fortune, and prosperity. Chanting this hymn pleases the Guru planet, removing obstacles in education, career, and spiritual growth.",
+    "desc_hi": "देवताओं के गुरु और ज्ञान, सौभाग्य व समृद्धि के दाता भगवान बृहस्पति को समर्पित यह आरती अत्यंत मंगलकारी है। इस स्तुति के गान से गुरु ग्रह प्रसन्न होते हैं और शिक्षा, करियर तथा आध्यात्मिक उन्नति की बाधाएं दूर होती हैं।"
+  },
+  "44": {
+    "name_hi": "बदरीनाथ आरती",
+    "god_hi": "भगवान विष्णु",
+    "desc_en": "This serene aarti glorifies Lord Badrinath, the eternal abode of Lord Vishnu nestled in the Himalayas, representing the supreme reality. Singing this hymn purifies the soul, bestowing inner peace and devotion to the sustainer of the universe.",
+    "desc_hi": "हिमालय की गोद में बसे भगवान विष्णु के धाम श्री बदरीनाथ को समर्पित यह शांत भाव वाली आरती परम सत्य का गुणगान करती है। इस आरती के गायन से आत्मा शुद्ध होती है, आंतरिक शांति मिलती है और जगत के पालनहार के प्रति भक्ति बढ़ती है।"
+  },
+  "48": {
+    "name_hi": "शीतला माता आरती",
+    "god_hi": "शीतला माता",
+    "desc_en": "Dedicated to Goddess Sheetala, the divine mother who cures fevers and infectious diseases, this aarti seeks Her healing grace. Regular chanting protects families from ailments and bestows physical health, purity, and peace.",
+    "desc_hi": "चेचक और ज्वर जैसे रोगों को हरने वाली देवी शीतला को समर्पित यह आरती उनकी आरोग्यकारी कृपा प्राप्त करने के लिए गाई जाती है। नियमित पाठ से परिवार की रक्षा रोगों से होती है तथा शारीरिक स्वास्थ्य, पवित्रता और शांति की प्राप्ति होती है।"
+  },
+  "49": {
+    "name_hi": "भैरव आरती",
+    "god_hi": "भैरव जी",
+    "desc_en": "This powerful aarti honors Lord Bhairav, the fierce protector aspect of Lord Shiva who wards off evil forces and fear. Reciting this devotional hymn dispels negative energies, protects against adversaries, and grants courage.",
+    "desc_hi": "भगवान शिव के रौद्र और रक्षक स्वरूप भगवान भैरव को समर्पित यह शक्तिशाली आरती दुष्ट शक्तियों और भय का नाश करती है। इस भक्तिमय स्तुति के पाठ से नकारात्मक ऊर्जा दूर होती है, शत्रुओं से रक्षा होती है और साधक को साहस प्राप्त होता है।"
+  },
+  "63": {
+    "name_hi": "पार्वती माता आरती",
+    "god_hi": "पार्वती माता",
+    "desc_en": "This auspicious aarti honors Goddess Parvati, the divine consort of Lord Shiva and the mother of the universe who bestows auspiciousness and marital bliss. Chanting this hymn invokes Her maternal grace, fostering harmony, love, and spiritual devotion in the family.",
+    "desc_hi": "भगवान शिव की अर्धांगिनी और जगत की माता पार्वती को समर्पित यह शुभ आरती सौभाग्य और पारिवारिक सुख प्रदान करती है। इस स्तोत्र के गायन से माता की करुणा प्राप्त होती है, जिससे घर में प्रेम, सामंजस्य और आध्यात्मिक भक्ति की वृद्धि होती है।"
+  },
+  "85": {
+    "name_hi": "यमुनाष्टकम्",
+    "god_hi": "यमुना माता",
+    "desc_en": "Authored by Sri Vallabhacharya, this revered hymn praises Goddess Yamuna and the sacred dust of her lotus feet originating from Lord Krishna. Reciting it bestows spiritual purity, devotion, and the fulfillment of all righteous desires.",
+    "desc_hi": "श्री वल्लभाचार्य जी द्वारा रचित यह पावन स्तोत्र माँ यमुना और भगवान श्रीकृष्ण के चरणों की धूलि की महिमा का गान करता है। इसके पाठ से आध्यात्मिक पवित्रता, भक्ति और सभी मनोवांछित फलों की प्राप्ति होती है।"
+  },
+  "87": {
+    "name_hi": "नर्मदाष्टकम्",
+    "god_hi": "नर्मदा माता",
+    "desc_en": "This divine hymn dedicated to Goddess Narmada was composed by Adi Shankaracharya to praise the holy river's purifying waters and compassionate grace. Chanting it removes all sins, fear of death, and brings inner peace.",
+    "desc_hi": "आदि शंकराचार्य जी द्वारा रचित यह दिव्य स्तोत्र माँ नर्मदा के पवित्र जलों और उनकी कृपा की वंदना करता है। इसका स्मरण करने से समस्त पापों और मृत्यु का भय दूर होता है तथा आंतरिक शांति प्राप्त होती है।"
+  },
+  "86": {
+    "name_hi": "शिव षडक्षर स्तोत्रम्",
+    "god_hi": "भगवान शिव",
+    "desc_en": "This sacred hymn dedicated to Lord Shiva centers on the powerful six-syllable mantra 'Om Namah Shivaya'. It is chanted by yogis and devotees to attain inner peace, divine wisdom, and ultimate liberation from worldly bondage.",
+    "desc_hi": "भगवान शिव को समर्पित यह पावन स्तोत्र 'ॐ नमः शिवाय' इस षडक्षर महामंत्र की महिमा का गान करता है। इसे योगी और भक्तगण आंतरिक शांति, दिव्य ज्ञान और मोक्ष प्राप्ति के लिए जपते हैं।"
+  },
+  "91": {
+    "name_hi": "रामं स्कन्दं हनूमन्तम (शयन प्रार्थना)",
+    "god_hi": "बहुदेव",
+    "desc_en": "This traditional bedtime prayer invokes Lord Rama, Kartikeya (Skanda), Hanuman, Garuda (Vainateya), and Vrikodara (Bhima) for divine protection during sleep. Reciting it before bed wards off bad dreams and ensures a peaceful, secure slumber.",
+    "desc_hi": "यह पारंपरिक शयन प्रार्थना रात्रि में सोते समय भगवान राम, स्कन्द, हनुमान, गरुड़ और वृकोदर का स्मरण कर रक्षा की कामना करती है। सोने से पहले इसके पाठ से दुःस्वप्नों का नाश होता है और शांतिपूर्ण नींद प्राप्त होती है।"
+  },
+  "78": {
+    "name_hi": "जय जय हे भगवति",
+    "god_hi": "सरस्वती माँ",
+    "desc_en": "This enchanting Saraswati Vandana, composed by Dr. Dinanath Bhardwaj, praises the goddess of learning as the embodiment of sacred sound and the nine rasas. Chanting it invokes her divine blessings for wisdom, eloquence, and artistic excellence.",
+    "desc_hi": "डॉ. दीनानाथ भारद्वाज द्वारा रचित यह मनमोहक सरस्वती वंदना ज्ञान की देवी को नादब्रह्म और नवरसों की स्वरूपा मानकर उनकी स्तुति करती है। इसके गान से बुद्धि, वाग्मीता और कला में प्रवीणता के लिए माँ का आशीर्वाद प्राप्त होता है।"
+  }
+}

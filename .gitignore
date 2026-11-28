@@ -2,3 +2,4 @@
 /tools/ramayan/node_modules/
 /tools/ramayan/__pycache__/
 /tools/travel/__pycache__/
+gita_image_generator/.env
